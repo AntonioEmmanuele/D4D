@@ -1,0 +1,3 @@
+hello world
+
+Always good to see gedit!
